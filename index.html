@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1624">
+<title>Tod auf der Aurora – Ein Kriminalfall</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><span class="logo">MS AURORA BOREALIS</span><span class="case">Aktenzeichen SG 2026/0317</span></header>
+<main id="app"></main>
+<nav class="tabs" id="tabs">
+  <button data-v="start">Akte</button>
+  <button data-v="beweise">Beweise</button>
+  <button data-v="notizen">Notizen</button>
+  <button data-v="loesung">Lösung</button>
+</nav>
+<div id="overlay" class="overlay" hidden>
+  <div class="ov-bar">
+    <button id="ov-close">✕ Schließen</button>
+    <span id="ov-title"></span>
+    <span class="ov-tools" id="ov-tools"></span>
+  </div>
+  <div id="ov-body" class="ov-body"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+window.LOESUNG={
+wer:"Kapitän Jonas Brandt",
+wie:"Digitoxin im Whisky",
+wo:"Suite 7001, Deck 7",
+wann:"Dienstag zwischen 02:14 und 02:29 Uhr",
+warum:"Hellwig hatte eine gefälschte Wartungsbuch-Eintragung entdeckt und drohte mit Anzeige und Entlassung",
+bew:["B03","B04","B05","B07","B09","B14"],
+antwort:"<p><b>Täter:</b> Kapitän Jonas Brandt (57)<br><b>Tatmittel:</b> Digitoxin im Whisky<br><b>Tatort:</b> Suite 7001, Deck 7<br><b>Tatzeit:</b> Dienstag 17.03.2026, 02:14 bis 02:29 Uhr in der Suite; Tod gegen 03:00 Uhr</p><p><b>Tathergang:</b> Er öffnete mit seiner Masterkarte M-01 um 23:48 den Medikamentenschrank der Krankenstation und nahm eine Ampulle Digitoxin. Um 02:14 betrat er mit M-01 die Suite 7001 und kippte das Gift in die bereits geöffnete Whiskyflasche.</p><p><b>Motiv:</b> Hellwig hatte entdeckt, dass Brandt das Wartungsbuch der Stabilisatoren mit der gefälschten Unterschrift des Chefingenieurs Brecht und einem falschen Prüfdatum manipuliert hatte. Hellwig drohte mit Anzeige und Entlassung.</p>",
+weg:[
+"<b>Schritt 1: Der Tod</b> [B01/B02]<br>Viktor Hellwig wird am Dienstag, 17.03.2026, um 06:40 Uhr tot in Suite 7001 gefunden, die Tür war von innen verschlossen und ohne Aufbruchspuren. Die Obduktion (B02) stellt eine Digitoxin-Vergiftung fest, Todeszeit 02:30 bis 03:30 Uhr. Das Gift steckt in der Whiskyflasche und im Glas (B13). Es war ein gezielter Giftmord, kein Unfall.",
+"<b>Schritt 2: Wann kam das Gift in die Flasche?</b> [B08, B11, A06]<br>Der Kassenbon (B08, Nr. 4471) belegt: Barkeeper Felix Auer lieferte um 01:50 Uhr eine versiegelte Flasche. Hellwig öffnete sie selbst. Felix verließ die Suite um 01:55 Uhr und hat ab 02:03 Uhr ein Videoalibi mit Nora (B11, A06). Das Gift kam erst nach dem Öffnen hinein, Felix entfällt als Täter, obwohl er Schulden und Angst vor Hellwig hat.",
+"<b>Schritt 3: Woher stammt das Gift?</b> [B09, A05, B03]<br>Dr. Lindqvist diktiert am 16.03. um 18:12 Uhr: Schrank B enthält 10 Ampullen Digitoxin (A05). Die Kontrollzählung am Morgen (B09) ergibt nur 9. Das Zutrittsprotokoll (B03) zeigt: Schrank B wurde am 16.03. um 23:48 Uhr mit der Masterkarte M-01 geöffnet.",
+"<b>Schritt 4: Wem gehört M-01?</b> [B03, A04]<br>M-01 ist die Karte des Kapitäns Jonas Brandt (Kartenliste in B03). Die beiden anderen Masterkarten wurden nicht benutzt: M-02 liegt seit dem 15.03. im Tresor (Aas), M-03 hat Carla Reyes. Brandt behauptet in der Vernehmung (A04), die Karte verlasse nie seine Person. Er kann sie also niemandem geliehen haben.",
+"<b>Schritt 5: Wer betrat die Suite?</b> [B03, B14, D01]<br>Um 02:14 Uhr öffnet M-01 die Suite 7001, um 02:29 Uhr tritt sie wieder aus. Leonora Voss fotografiert um 02:12 Uhr das Nordlicht auf Deck 7. In der Spiegelung der Scheibe steht eine Gestalt in Uniform mit vier goldenen Ärmelstreifen direkt vor Tür 7001 (B14). Ihr Instagram-Post (D01) bestätigt den Zeitstempel 02:12 Uhr.",
+"<b>Schritt 6: Brandts Alibi bricht zusammen</b> [B04, B07, A04]<br>Brandt sagt (A04), er habe die Brücke nicht verlassen. Das Logbuch (B04) vermerkt: 02:08 Uhr Kapitän verlässt die Brücke, 02:33 Uhr wieder da. Seine Begründung für das Verlassen der Gala um 23:40 Uhr, ein Funkspruch, ist ebenfalls erlogen: Das Funkjournal (B07) hat in dieser Zeit keinen Eintrag.",
+"<b>Schritt 7: Das Motiv</b> [B05, B06, A03, A02, B10, D04]<br>Das Wartungsbuch der Stabilisatoren (B05) enthält einen Eintrag vom Donnerstag, 12.03.2026, mit angeblicher Unterschrift von Chefingenieur Brecht, in Brandts Schriftbild. Brecht war an diesem Tag im Urlaub (Schichtbuch B06) und hat Brandt die Fälschung am 16.03. um 17:40 Uhr gemeldet (A03). Hellwig entdeckte die Fälschung ebenfalls (A02, 22:30 Uhr), plante für 02:00 Uhr die Aussprache mit Brandt (B10) und bereitete Strafanzeige und Kündigung vor (D04). Brandt hätte Karriere, Pension und Freiheit verloren.",
+"<b>Schritt 8: Das Passwort</b> [B10, B12, D04]<br>Hellwigs Zettel (B10) verrät: Laptop-Passwort = Schiffsname + Jahr der Taufe. Die Bordzeitung (B12) nennt in der Nebenmeldung „Aurora wird 15“ den Stapellauf im Mai 2011. Passwort: <b>Aurora2011</b> (Groß- und Kleinschreibung egal). Es öffnet das Postfach D04."
+],
+fahrten:[
+["Svenja Hellwig","A01, D02","Motiv: sollte enterbt werden (Mailbox A01, Termin Dr. Keller 11:00). Alibi: Live-Story in der Sky Lounge 02:05 bis 02:40 Uhr mit Zeugen und Kommentaren (D02), danach Aufzug mit Jule 03:10 Uhr."],
+["Felix Auer","B08, B11, A06","Motiv: Schulden (4200 Euro im Casino), Angst vor Entdeckung. Gelegenheit: er war in der Suite. Aber die Flasche war versiegelt und wurde von Hellwig selbst geöffnet, und ab 02:03 Uhr besteht ein Videoalibi."],
+["Carla Reyes","D03, B12","Motiv: die Auslagerung des Hotelbetriebs gefährdet ihren Job. Sie hat M-03, aber die Karte wurde nie benutzt. Alibi: Rezeption 01:30 bis 03:00 Uhr mit Kamera."],
+["Dr. Mara Lindqvist","A05, B09","Hatte Zugriff auf Schrank B, meldet die Differenz aber selbst. Alibi: Gala-Tisch bis 00:30 Uhr mit elf Zeugen, danach Kabine 4012. Ihre Karte erscheint zwischen 22:09 und 06:52 Uhr nicht im Protokoll."],
+["Leonora Voss","B14, D01","Hatte eine Auseinandersetzung mit Hellwig, ist aber die Zeugin, deren Foto Brandt belastet. Ihre Karte taucht in den Protokollen nicht auf."],
+["Lars Pettersen","B04, B07","Erster Offizier, hatte bis 00:30 Uhr Wache und schlief danach allein in Kabine Deck 9 (kein Zeuge). Kein Motiv, keine Karte in den Protokollen."]
+],
+zeit:[
+["16.03. 17:40","Bordtelefon","Brecht meldet Brandt die gefälschte Unterschrift. Brandt: kein Wort zum Eigner."],
+["16.03. 18:12","Krankenstation","Dr. Lindqvist diktiert Inventur: Digitoxin 10 Ampullen, Schrank B."],
+["16.03. 21:10","Mailbox","Hellwig enterbt Svenja per Mailbox."],
+["16.03. 22:30","Bordtelefon","Hellwig fordert von der Brücke eine Erklärung zum Wartungsbuch."],
+["16.03. 23:10","Bar","Felix schickt Nora eine Sprachnachricht (Schulden)."],
+["16.03. 23:40","Gala-Saal","Brandt verlässt das Galadinner. Ein Funkspruch existiert nicht."],
+["16.03. 23:48","Krankenstation","Karte M-01 öffnet Schrank B. Danach fehlt eine Ampulle Digitoxin."],
+["17.03. 01:50","Suite 7001","Felix bringt eine versiegelte Flasche Whisky (Bon 4471). Hellwig öffnet um 01:52."],
+["17.03. 01:55","Suite 7001","Felix verlässt die Suite."],
+["17.03. 02:05","Sky Lounge","Svenja beginnt ihre Live-Story bis 02:40."],
+["17.03. 02:08","Brücke","Brandt verlässt die Brücke (Logbuch: Kontrollgang)."],
+["17.03. 02:12","Deck 7","Leonora fotografiert das Nordlicht; im Fenster spiegelt sich eine Gestalt mit vier Ärmelstreifen."],
+["17.03. 02:14","Suite 7001","M-01 öffnet die Tür. Brandt betritt die Suite."],
+["17.03. 02:29","Suite 7001","M-01 Austritt. Das Gift ist in der Flasche."],
+["17.03. 02:33","Brücke","Brandt wieder auf der Brücke (Logbuch)."],
+["17.03. ca. 03:00","Suite 7001","Hellwig trinkt und stirbt."],
+["17.03. 06:40","Suite 7001","Steward Tomas Vidal findet die Leiche."]
+]};
